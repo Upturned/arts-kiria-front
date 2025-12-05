@@ -1,0 +1,107 @@
+{
+  "produtos": [
+    {
+      "ativo": true,
+      "categoria": { "id": 1, "nome": "Casacos" },
+      "codigoProduto": "cas_ver_01",
+      "cor": { "id": 1, "nome": "Vermelho", "hex": "#FF0000" },
+      "descricao": "Casaco fino, vermelho e chique!",
+      "destaque": true,
+      "idProduto": 1,
+      "imagemUrl": "https://plus.unsplash.com/premium_photo-1675186049366-64a655f8f537?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEyfHx8ZW58MHx8fHx8",
+      "maisVendido": false,
+      "nome": "Casaco Vermelho",
+      "preco": 129.99,
+      "subcategoria": { "id": 1, "nome": "Minimalista" },
+      "tamanhos": [
+        { "id": 1, "nome": "P", "estoque": 3 },
+        { "id": 2, "nome": "M", "estoque": 4 },
+        { "id": 3, "nome": "G", "estoque": 2 }
+      ],
+      "tipo": { "id": 1, "nome": "Formal" }
+    },
+
+    {
+      "ativo": true,
+      "categoria": { "id": 2, "nome": "Vestidos" },
+      "codigoProduto": "ves_ros_01",
+      "cor": { "id": 2, "nome": "Rosa", "hex": "#FFC0CB" },
+      "descricao": "Vestido elegante rosa, ideal para eventos especiais.",
+      "destaque": true,
+      "idProduto": 2,
+      "imagemUrl": "https://plus.unsplash.com/premium_photo-1675186049366-64a655f8f537?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEyfHx8ZW58MHx8fHx8",
+      "maisVendido": true,
+      "nome": "Vestido Rosa Elegante",
+      "preco": 189.9,
+      "subcategoria": { "id": 2, "nome": "Luxo" },
+      "tamanhos": [
+        { "id": 1, "nome": "P", "estoque": 5 },
+        { "id": 2, "nome": "M", "estoque": 3 },
+        { "id": 3, "nome": "G", "estoque": 1 }
+      ],
+      "tipo": { "id": 2, "nome": "Fashion" }
+    },
+
+    {
+      "ativo": true,
+      "categoria": { "id": 3, "nome": "Blusas" },
+      "codigoProduto": "blu_bra_01",
+      "cor": { "id": 3, "nome": "Branco", "hex": "#FFFFFF" },
+      "descricao": "Blusa casual branca, confortável para o dia a dia.",
+      "destaque": false,
+      "idProduto": 3,
+      "imagemUrl": "https://plus.unsplash.com/premium_photo-1675186049366-64a655f8f537?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEyfHx8ZW58MHx8fHx8",
+      "maisVendido": true,
+      "nome": "Blusa Básica Branca",
+      "preco": 69.9,
+      "subcategoria": { "id": 3, "nome": "Casual" },
+      "tamanhos": [
+        { "id": 1, "nome": "P", "estoque": 10 },
+        { "id": 2, "nome": "M", "estoque": 8 },
+        { "id": 3, "nome": "G", "estoque": 6 }
+      ],
+      "tipo": { "id": 3, "nome": "Casual" }
+    },
+
+    {
+      "ativo": true,
+      "categoria": { "id": 4, "nome": "Calças" },
+      "codigoProduto": "cal_pre_01",
+      "cor": { "id": 4, "nome": "Preto", "hex": "#000000" },
+      "descricao": "Calça preta estilo wide leg, moderna e confortável.",
+      "destaque": false,
+      "idProduto": 4,
+      "imagemUrl": "https://plus.unsplash.com/premium_photo-1675186049366-64a655f8f537?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEyfHx8ZW58MHx8fHx8",
+      "maisVendido": true,
+      "nome": "Calça Wide Leg Preta",
+      "preco": 149.99,
+      "subcategoria": { "id": 4, "nome": "Street" },
+      "tamanhos": [
+        { "id": 2, "nome": "M", "estoque": 7 },
+        { "id": 3, "nome": "G", "estoque": 4 }
+      ],
+      "tipo": { "id": 4, "nome": "Urbano" }
+    },
+
+    {
+      "ativo": true,
+      "categoria": { "id": 5, "nome": "Saias" },
+      "codigoProduto": "sai_mid_01",
+      "cor": { "id": 5, "nome": "Azul Marinho", "hex": "#001F3F" },
+      "descricao": "Saia midi elegante com corte moderno.",
+      "destaque": true,
+      "idProduto": 5,
+      "imagemUrl": "https://plus.unsplash.com/premium_photo-1675186049366-64a655f8f537?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEyfHx8ZW58MHx8fHx8",
+      "maisVendido": false,
+      "nome": "Saia Midi Azul",
+      "preco": 119.9,
+      "subcategoria": { "id": 5, "nome": "Clássica" },
+      "tamanhos": [
+        { "id": 1, "nome": "P", "estoque": 2 },
+        { "id": 2, "nome": "M", "estoque": 5 },
+        { "id": 3, "nome": "G", "estoque": 2 }
+      ],
+      "tipo": { "id": 5, "nome": "Elegante" }
+    }
+  ]
+}

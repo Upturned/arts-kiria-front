@@ -4,6 +4,8 @@ import { Login } from './pages/login/login';
 import { Home } from './pages/home/home';
 import { NoHeader } from './components/no-header/no-header';
 import { MainLayout } from './components/main-layout/main-layout';
+import { DetalhesProduto } from './pages/detalhes-produto/detalhes-produto';
+import { Carrinho } from './pages/carrinho/carrinho';
 
 export const routes: Routes = [
   {
@@ -11,15 +13,19 @@ export const routes: Routes = [
     component: NoHeader,
     children: [
       { path: '', component: Welcome },
-      { path: 'login', component: Login }
-    ]
+      { path: 'login', component: Login },
+    ],
   },
   {
     path: '',
-    component: MainLayout,
-    children: [
-      { path: 'home', component: Home }
-    ]
-  }
-
+    children: [{ path: 'home', component: Home }],
+  },
+  {
+    path: '',
+    children: [{ path: 'detalhe-produto/:id', component: DetalhesProduto }],
+  },
+  {
+    path: '',
+    children: [{ path: 'carrinho', component: Carrinho }],
+  },
 ];

@@ -1,0 +1,89 @@
+<div class="pagina-detalhe">
+  <mat-toolbar class="topo">
+    <span class="topo-logo">Art's de Kíria</span>
+
+    <div class="topo-busca">
+      <div class="busca-container">
+        <mat-icon class="busca-icone">search</mat-icon>
+        <input type="text" placeholder="O que você procura hoje?" [(ngModel)]="termoBusca" />
+        <button mat-icon-button *ngIf="termoBusca">
+          <mat-icon>close</mat-icon>
+        </button>
+      </div>
+    </div>
+
+    <div class="topo-acoes">
+      <button mat-icon-button aria-label="Favoritos">
+        <mat-icon>favorite_border</mat-icon>
+      </button>
+      <button mat-icon-button aria-label="Carrinho">
+        <mat-icon>shopping_bag</mat-icon>
+      </button>
+      <button mat-icon-button aria-label="Minha conta">
+        <mat-icon>person_outline</mat-icon>
+      </button>
+    </div>
+  </mat-toolbar>
+
+  <main class="layout-produto" *ngIf="produto">
+    <div class="coluna-imagem">
+      <div class="moldura-imagem">
+        <img [src]="produto.imagemUrl" [alt]="produto.nome" />
+      </div>
+    </div>
+
+    <div class="coluna-infos">
+      <div class="info-bloco">
+        <h3 class="label-serif">DESCRIÇÃO__________</h3>
+        <p class="texto-descricao">{{ produto.descricao }}</p>
+        <div class="linha-pontilhada"></div>
+      </div>
+
+      <div class="info-bloco">
+        <h3 class="label-serif">CÓDIGO_____</h3>
+        <p class="texto-codigo">{{ produto.codigo }}</p>
+      </div>
+
+      <div class="info-bloco area-cor">
+        <h3 class="label-serif">COR</h3>
+        <div class="grid-cores">
+          <div
+            class="bolinha-cor"
+            *ngFor="let cor of produto.cores"
+            [style.background-color]="cor"
+            [class.selecionada]="cor === corSelecionada"
+            (click)="selecionarCor(cor)"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divisor-vertical"></div>
+
+    <div class="coluna-tamanhos">
+      <h3 class="label-serif">TAMANHO</h3>
+
+      <div class="grid-tamanhos">
+        <button
+          class="pill-tamanho"
+          *ngFor="let tam of produto.tamanhos"
+          [class.ativo]="tam === tamanhoSelecionado"
+          (click)="selecionarTamanho(tam)"
+        >
+          {{ tam }}
+        </button>
+      </div>
+
+      <div class="area-guia">
+        <h3 class="label-serif">GUIA DE TAMANHO</h3>
+        <div class="texto-guia">
+          <p>Descrição__________</p>
+          <p class="guia-detalhe">{{ produto.guiaTamanhoTexto }}</p>
+          <div class="linha-pontilhada"></div>
+        </div>
+      </div>
+
+      <button class="btn-adicionar">ADICIONAR</button>
+    </div>
+  </main>
+</div>

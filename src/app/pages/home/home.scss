@@ -1,0 +1,266 @@
+/* Variáveis para facilitar ajustes */
+$primary-color: #87a97a;
+$bg-color: #f8f9fa;
+$text-dark: #2c3e50;
+$text-light: #f4eee5;
+$accent-gold: #c5a059;
+
+.pagina {
+  min-height: 100vh;
+  background-color: $bg-color;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- TOPO --- */
+.topo {
+  background-color: $primary-color;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+  gap: 24px;
+  height: 80px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Sombra suave */
+  z-index: 10;
+}
+
+.topo-logo {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Busca Customizada (Estilo Pílula) */
+.topo-busca {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.busca-container {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 8px 16px;
+  border-radius: 50px;
+  width: 100%;
+  max-width: 500px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+
+  &:focus-within {
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transform: scale(1.01);
+  }
+
+  .busca-icone {
+    color: #888;
+    margin-right: 8px;
+  }
+
+  input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    font-size: 14px;
+    color: #333;
+
+    &::placeholder {
+      color: #999;
+    }
+  }
+}
+
+.topo-acoes button {
+  color: #fff;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: scale(1.1);
+    background-color: rgba(255,255,255,0.1);
+  }
+}
+
+/* --- MENU CATEGORIAS --- */
+.menu-categorias {
+  background-color: #fff;
+  border-bottom: 1px solid #eaeaea;
+  padding: 0 40px;
+  justify-content: center;
+}
+
+.menu-categorias .mat-mdc-tab-link {
+  font-size: 15px;
+  color: #666;
+  opacity: 0.8;
+  letter-spacing: 0.5px;
+
+  &.mdc-tab--active {
+    color: $primary-color;
+    font-weight: 600;
+    opacity: 1;
+  }
+}
+
+/* --- SEÇÃO PRODUTOS --- */
+.secao-produtos {
+  flex: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.aviso-vazio {
+  text-align: center;
+  color: #999;
+  padding: 60px;
+
+  mat-icon { font-size: 48px; width: 48px; height: 48px; margin-bottom: 16px; opacity: 0.5; }
+  p { font-size: 18px; }
+}
+
+/* --- SWIPER --- */
+swiper-container {
+  padding-bottom: 50px; /* Espaço para as bolinhas */
+  --swiper-navigation-color: #87a97a;
+  --swiper-pagination-color: #87a97a;
+  --swiper-navigation-size: 30px;
+}
+
+swiper-slide {
+  display: flex;
+  justify-content: center;
+  padding: 10px; /* Espaço para a sombra não cortar */
+}
+
+/* --- CARD PRODUTO MODERNO --- */
+.card-produto {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 260px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  border: 1px solid transparent;
+
+  &:hover {
+    transform: translateY(-8px); /* Levanta o card */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08); /* Sombra suave */
+    border-color: rgba(135, 169, 122, 0.2);
+
+    .card-imagem-container img {
+      transform: scale(1.08); /* Zoom na imagem */
+    }
+
+    .btn-comprar {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+.card-imagem-container {
+  width: 100%;
+  height: 320px; /* Mais alto, estilo Zara */
+  overflow: hidden;
+  position: relative;
+  background-color: #f0f0f0;
+}
+
+.card-imagem-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.tag-novo {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: #000;
+  color: #fff;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.card-info {
+  padding: 16px;
+  text-align: center;
+}
+
+.card-titulo {
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+  margin: 0 0 8px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-preco {
+  font-size: 18px;
+  font-weight: 700;
+  color: $primary-color;
+  margin: 0;
+}
+
+.card-parcelamento {
+  font-size: 11px;
+  color: #999;
+  margin-top: 4px;
+}
+
+/* Botão "Adicionar" que aparece no hover (opcional, estilo moderno) */
+.btn-comprar {
+  width: 100%;
+  padding: 12px;
+  background-color: $text-dark;
+  color: #fff;
+  border: none;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  /* Escondido por padrão no desktop */
+  opacity: 0;
+  transform: translateY(10px);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .topo {
+    flex-direction: column;
+    height: auto;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .busca-container { max-width: 100%; }
+
+  .card-imagem-container { height: 250px; }
+
+  /* No celular o botão de comprar fica sempre visível ou fixo, aqui deixamos ele fixo no card */
+  .btn-comprar {
+    position: static;
+    opacity: 1;
+    transform: none;
+    margin-top: 8px;
+    border-radius: 0 0 16px 16px;
+  }
+}

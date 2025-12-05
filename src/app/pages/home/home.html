@@ -1,1 +1,74 @@
-<p>home works!</p>
+<div class="pagina">
+  <mat-toolbar class="topo">
+    <span class="topo-logo">Art's de Kíria</span>
+
+    <div class="topo-busca">
+      <div class="busca-container">
+        <mat-icon class="busca-icone">search</mat-icon>
+        <input
+          type="text"
+          placeholder="O que você procura hoje?"
+          [(ngModel)]="termoBusca"
+          (keyup.enter)="pesquisar()"
+        >
+        <button mat-icon-button *ngIf="termoBusca" (click)="limparBusca()">
+          <mat-icon>close</mat-icon>
+        </button>
+      </div>
+    </div>
+
+    <div class="topo-acoes">
+      <button mat-icon-button aria-label="Favoritos">
+        <mat-icon>favorite_border</mat-icon>
+      </button>
+      <button mat-icon-button aria-label="Carrinho">
+        <mat-icon>shopping_bag</mat-icon> </button>
+      <button mat-icon-button aria-label="Minha conta">
+        <mat-icon>person_outline</mat-icon> </button>
+    </div>
+  </mat-toolbar>
+
+  <nav mat-tab-nav-bar class="menu-categorias" [tabPanel]="tabPanel">
+    <a mat-tab-link *ngFor="let cat of categorias"
+       [active]="cat === categoriaSelecionada"
+       (click)="selecionarCategoria(cat)">
+      {{ cat }}
+    </a>
+  </nav>
+  <mat-tab-nav-panel #tabPanel></mat-tab-nav-panel>
+
+  <section class="secao-produtos">
+    <div *ngIf="produtosFiltrados.length === 0" class="aviso-vazio">
+      <mat-icon>search_off</mat-icon>
+      <p>Poxa, não encontramos nada com esse nome.</p>
+    </div>
+
+    <swiper-container
+      *ngIf="produtosFiltrados.length > 0"
+      [breakpoints]="breakpoints"
+      navigation="true"
+      pagination="true"
+      pagination-clickable="true"
+    >
+      <swiper-slide *ngFor="let produto of produtosFiltrados">
+        <div class="card-produto"> <div class="card-imagem-container">
+            <img *ngIf="produto.imagemUrl" [src]="produto.imagemUrl" [alt]="produto.descricao" loading="lazy"/>
+            <span class="tag-novo" *ngIf="produto.categoria === 'DESTAQUES'">NOVO</span>
+          </div>
+
+          <div class="card-info">
+            <h3 class="card-titulo">{{ produto.descricao }}</h3>
+            <p class="card-preco">
+              {{ produto.preco | currency : 'BRL' : 'symbol-narrow' : '1.2-2' : 'pt-BR' }}
+            </p>
+            <p class="card-parcelamento">ou 3x de {{ (produto.preco / 3) | currency:'BRL' }}</p>
+          </div>
+
+          <button class="btn-comprar">
+            Vê Detalhes
+          </button>
+        </div>
+      </swiper-slide>
+    </swiper-container>
+  </section>
+</div>
