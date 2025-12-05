@@ -1,0 +1,43 @@
+<div class="container">
+  <h1 class="titulo">ART’S DE KÍRIA</h1>
+
+  <h2 class="subtitulo">JÁ SOU CLIENTE/REGISTRAR</h2>
+
+  <form [formGroup]="loginForm" class="login-form">
+    <div class="label">E-mail ou número de celular:</div>
+    <mat-form-field appearance="fill" class="input-field">
+      <input matInput formControlName="email" />
+    </mat-form-field>
+
+    <div class="label">Senha:</div>
+    <mat-form-field appearance="fill" class="input-field">
+      <input matInput formControlName="password" type="password" />
+    </mat-form-field>
+
+    <button mat-stroked-button class="bt-welcome" (click)="login()">entrar</button>
+
+    <div class="linha-ou">
+      <mat-divider></mat-divider>
+      <div class="linha"></div>
+      <span class="tx-divisor">OU</span>
+      <div class="linha"></div>
+      <mat-divider></mat-divider>
+    </div>
+
+    <h3 class="google-title">ENTRAR COM GOOGLE</h3>
+
+    <button mat-stroked-button class="social-btn">
+      <img src="assets/google.png" class="icon" />
+      Entrar com google
+    </button>
+
+    <button mat-stroked-button class="social-btn">
+      <img src="assets/facebook.png" class="icon" />
+      Entrar com facebook
+    </button>
+  </form>
+
+  <p class="terms">
+    Ao continuar, você concorda com nossa Política de Privacidade e Cookies e Termos e condições.
+  </p>
+</div>

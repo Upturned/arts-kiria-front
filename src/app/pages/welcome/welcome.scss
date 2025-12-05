@@ -1,0 +1,74 @@
+.container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: rgb(205, 207, 192);
+}
+
+.logo-titulo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.-logo {
+  width: 110px;
+  margin-bottom: 10px;
+}
+
+.titulo {
+  font-family: 'Lucida Handwriting', serif;
+  font-size: 48px;
+  font-weight: 600;
+  color: #2d2d2d;
+}
+
+.card-botoes {
+  width: 380px;
+  padding: 40px 30px;
+  background-color: rgb(241, 235, 229);
+  border-radius: 6px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bt-welcome {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  color: rgb(69, 66, 53) !important;
+  border-color: #2d2d2d;
+  border-radius: 0;
+}
+
+.icones-social {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+.mat-mdc-icon-button {
+  color: #2d2d2d;
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .logo-titulo {
+    align-items: center;
+  }
+
+  .card-botoes {
+    margin-top: 40px;
+  }
+}
